@@ -96,26 +96,25 @@ O projeto utiliza arquitetura dimensional com separação clara entre fatos e di
 ## 📸 Screenshots
 
 ### Visão Geral — OEE
-![Visão Geral](screenshots/01-visao-geral.png)
+![Visão Geral](01-visao-geral.PNG)
 
 ### Produção Real x Teórica
-![Produção](screenshots/02-producao.png)
+![Produção](02-producao.PNG)
 
 ### Paradas de Máquina
-![Paradas](screenshots/03-paradas.png)
+![Paradas](03-paradas.PNG)
 
 ### Análise de Perdas
-![Perdas](screenshots/04-perdas.png)
+![Perdas](04-perdas.PNG)
 
 ### Análise por Injetora
-![Injetora](screenshots/05-injetora.png)
+![Injetora](05-injetora.PNG)
 
 ### Análise por Operador
-![Operador](screenshots/05a-operador.png)
+![Operador](05a-operador.PNG)
 
 ### Modelo de Dados — Star Schema
-![Modelo](screenshots/07-modelo-dados.png)
-
+![Modelo](07-modelo-dados.PNG)
 ---
 
 ## 👤 Autor
